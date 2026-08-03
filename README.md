@@ -72,7 +72,7 @@ Open **http://localhost:5173** in your browser.
 
 ## 🌐 Live Website
 
-[Add your deployed link here]
+(https://anirudhrajawat.github.io/Mindful/)
 
 ## 📄 API Routes
 
